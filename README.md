@@ -1,16 +1,25 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="dxpemxnk — Frontend / React + TypeScript" width="880">
+</p>
 
-<!--
-**dxpemxnk/dxpemxnk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Обо мне
 
-Here are some ideas to get you started:
+Разрабатываю интерфейсы на React и TypeScript. В работе делаю формы с валидацией, таблицы с фильтрами и экраны с ролевым доступом. В своих проектах собираю веб-приложения целиком — от интерфейса до REST API и базы данных.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Избранные проекты
+
+| Проект | Что внутри | Стек |
+| :--- | :--- | :--- |
+| [**BookApp**](https://github.com/dxpemxnk/pet-proj) | Каталог книг с категориями, авторизацией и управлением записями | React · TypeScript · Express · PostgreSQL |
+| [**SEDO**](https://github.com/dxpemxnk/sedo-proj) | Приложение для работы с документами и категориями. PostgreSQL можно запустить в Docker | React · TypeScript · Express · Sequelize |
+| [**Криптокалькулятор**](https://github.com/dxpemxnk/test-cryptocalc) | Калькулятор обмена с проверкой суммы, лимитами и комиссией | Vite · CoinGecko API |
+| [**Регистрация и вход**](https://github.com/dxpemxnk/test-registration) | Формы регистрации и входа, серверная валидация и JWT-аутентификация | Redux Toolkit · REST API · JWT |
+
+## Технологии
+
+| Область | Инструменты |
+| :--- | :--- |
+| **Интерфейсы** | React, TypeScript, JavaScript, Material UI |
+| **Данные и формы** | Redux Toolkit, RTK Query, Formik, Yup |
+| **Сервер и БД** | Node.js, Express, PostgreSQL, Sequelize |
+| **Сборка и окружение** | Vite, Docker, Git |
