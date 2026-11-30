@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218" role="img" aria-labelledby="title">
+  <title id="title">dxpemxnk — Frontend / React + TypeScript</title>
+  <defs>
+    <linearGradient id="background">
+      <stop stop-color="#101b24"/>
+      <stop offset="1" stop-color="#122c2b"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#7cbaab" stroke-opacity=".18"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="878" height="216" rx="19"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="878" height="216" rx="19" fill="url(#background)" stroke="#35564f"/>
+  <g clip-path="url(#frame)">
+    <path d="M500 0H880V218H500Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#8ae3b5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m718 52 72 42-72 42-72-42z" stroke-width="2"/>
+      <path d="m646 113 72 42 72-42m-144 19 72 42 72-42" stroke-width="2" opacity=".6"/>
+      <path d="m713 84-16 10 16 10m10-20 16 10-16 10" stroke-width="2"/>
+      <path d="M790 94h41m-185 0h-58" opacity=".55"/>
+    </g>
+    <g fill="#8ae3b5">
+      <circle cx="588" cy="94" r="4"/>
+      <circle cx="831" cy="94" r="4"/>
+    </g>
+  </g>
+  <text x="52" y="108" fill="#f5fbf8" font-family="system-ui, sans-serif" font-size="62" font-weight="700">dxpemxnk</text>
+  <text x="55" y="151" fill="#a5ebc6" font-family="monospace" font-size="23">Frontend / React + TypeScript</text>
+</svg>
