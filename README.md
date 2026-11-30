@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="dxpemxnk — Frontend / React + TypeScript" width="880">
+  <img src="./assets/profile-banner.svg" alt="Victor · @devmonkhub — Frontend Developer" width="960">
 </p>
 
 ## Обо мне
@@ -10,10 +10,10 @@
 
 | Проект | Что внутри | Стек |
 | :--- | :--- | :--- |
-| [**BookApp**](https://github.com/dxpemxnk/pet-proj) | Каталог книг с категориями, авторизацией и управлением записями | React · TypeScript · Express · PostgreSQL |
-| [**SEDO**](https://github.com/dxpemxnk/sedo-proj) | Приложение для работы с документами и категориями. PostgreSQL можно запустить в Docker | React · TypeScript · Express · Sequelize |
-| [**Криптокалькулятор**](https://github.com/dxpemxnk/test-cryptocalc) | Калькулятор обмена с проверкой суммы, лимитами и комиссией | Vite · CoinGecko API |
-| [**Регистрация и вход**](https://github.com/dxpemxnk/test-registration) | Формы регистрации и входа, серверная валидация и JWT-аутентификация | Redux Toolkit · REST API · JWT |
+| [**BookApp**](https://github.com/devmonkhub/pet-proj) | Каталог книг с категориями, авторизацией и управлением записями | React · TypeScript · Express · PostgreSQL |
+| [**SEDO**](https://github.com/devmonkhub/sedo-proj) | Приложение для работы с документами и категориями. PostgreSQL можно запустить в Docker | React · TypeScript · Express · Sequelize |
+| [**Криптокалькулятор**](https://github.com/devmonkhub/test-cryptocalc) | Калькулятор обмена с проверкой суммы, лимитами и комиссией | Vite · CoinGecko API |
+| [**Регистрация и вход**](https://github.com/devmonkhub/test-registration) | Формы регистрации и входа, серверная валидация и JWT-аутентификация | Redux Toolkit · REST API · JWT |
 
 ## Технологии
 
